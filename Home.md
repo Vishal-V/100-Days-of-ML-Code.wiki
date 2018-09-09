@@ -1,3 +1,0 @@
-The resources for this challenge include:
-1. [Udacity's Intro to Machine Learning course](https://in.udacity.com/course/intro-to-machine-learning--ud120-india) which  is a 10 week course that introduces the concepts of machine learning in a very engaging manner.
-2. This [Github repo ](https://github.com/udacity/machine-learning/tree/master/projects) contains all resources for projects  in the course
